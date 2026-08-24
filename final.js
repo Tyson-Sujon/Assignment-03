@@ -39,3 +39,19 @@ if (ext[0].includes("#") == true) {
 } else {
   console.log("Delete");
 }
+/** Problem 05 - ( PH Email Generator )  */
+var student = { name: "mewo", roll: 96, department: "cse" };
+//write your code here
+
+let emailID =
+  student.name + student.roll + "." + student.department + "@ph.ac.bd";
+console.log(emailID);
+
+/** Problem 06 :  (Current Salary )  */
+
+var experience = 3;
+var startingSalary = 15000;
+//write your code here
+
+let Salary = startingSalary * (1 + 5 / 100) ** experience;
+console.log(Salary.toFixed(2));

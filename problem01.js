@@ -1,9 +1,8 @@
-/** Problem 05 - ( PH Email Generator )  */
-var student = { name: "jhankar", roll: 1014, department: "cse" };
+/** Problem 06 :  (Current Salary )  */
+
+var experience = 40;
+var startingSalary = 30000;
 //write your code here
 
-for (const key in student) {
-  x = Object.values(student);
-}
-
-console.log(x);
+let Salary = startingSalary * (1 + 5 / 100) ** experience;
+console.log(Salary.toFixed(2));
