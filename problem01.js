@@ -1,14 +1,9 @@
-/** Problem 04 - (Delete / Store) */
-var fileName = "pdfData.jpg";
+/** Problem 05 - ( PH Email Generator )  */
+var student = { name: "jhankar", roll: 1014, department: "cse" };
 //write your code here
 
-let ext = fileName.split(".");
-if (ext[0].includes("#") == true) {
-  console.log("Store");
-} else if (ext[1] == "pdf") {
-  console.log("Store");
-} else if (ext[1] == "docx") {
-  console.log("Store");
-} else {
-  console.log("Delete");
+for (const key in student) {
+  x = Object.values(student);
 }
+
+console.log(x);
